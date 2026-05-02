@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tech-shop-ecommerce/static/css/main.a9a44919.css",
+    "main.js": "/tech-shop-ecommerce/static/js/main.ea91a6b1.js",
+    "static/js/453.6969e199.chunk.js": "/tech-shop-ecommerce/static/js/453.6969e199.chunk.js",
+    "index.html": "/tech-shop-ecommerce/index.html",
+    "main.a9a44919.css.map": "/tech-shop-ecommerce/static/css/main.a9a44919.css.map",
+    "main.ea91a6b1.js.map": "/tech-shop-ecommerce/static/js/main.ea91a6b1.js.map",
+    "453.6969e199.chunk.js.map": "/tech-shop-ecommerce/static/js/453.6969e199.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9a44919.css",
+    "static/js/main.ea91a6b1.js"
+  ]
+}
